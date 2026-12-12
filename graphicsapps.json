@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "initialDelaySeconds": 3,
+  "initialDelaySeconds": 3000000000000000000,
   "showDurationSeconds": 25,
   "repeatEverySeconds": 10,
 
