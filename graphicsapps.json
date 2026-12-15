@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "initialDelaySeconds": 3000000000000000000,
+  "initialDelaySeconds": 3,
   "showDurationSeconds": 25,
   "repeatEverySeconds": 10,
 
@@ -47,7 +47,7 @@
           "contentScale": "fit",
           "cornerRadiusDp": 20,
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "button",
@@ -64,7 +64,7 @@
           "marginTopDp": 12,
           "gravity": "center",
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "countdown",
@@ -96,7 +96,7 @@
           "contentScale": "fit",
           "cornerRadiusDp": 20,
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "button",
@@ -113,7 +113,7 @@
           "marginTopDp": 12,
           "gravity": "center",
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "countdown",
@@ -145,7 +145,7 @@
           "contentScale": "fit",
           "cornerRadiusDp": 20,
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "button",
@@ -162,7 +162,7 @@
           "marginTopDp": 12,
           "gravity": "center",
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
         },
         {
           "type": "countdown",
